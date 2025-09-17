@@ -1,0 +1,269 @@
+.what-we-do{
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+}
+
+.what-we-do-wrapper{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 30px;
+    background: linear-gradient(104.56deg, #6e6e6e 2.91%, #2c2c2c 93.99%);
+    color: #fff;
+    height: 600px;
+}   
+
+.what-we-do-left{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: center;
+    gap: 2rem;
+    flex: 1;
+    padding: 10rem 4rem;
+    border-right: 1px solid rgba(255, 255, 255, 0.507);
+}
+
+.what-we-do-left h2{
+    font-weight: 400;
+}
+
+.what-we-do-left p{
+    font-size: 22px;
+}
+
+.what-we-do-left .btn{
+    background: #fff;
+    color: var(--dark);
+    position: relative;
+    overflow: hidden;
+}
+
+.what-we-do-left .btn:hover span{
+    color: #fff;
+}
+
+.what-we-do-left .btn::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: var(--dark);
+    transition: all 0.3s ease;
+    z-index: -1;
+}
+
+.what-we-do-left .btn:hover::before{
+    left: 0;
+}
+
+.what-we-do-right{
+    margin: 0 3rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.what-we-do-right h3{
+    font-weight: 400;
+    position: sticky;
+    top: 0;
+    margin-top: 1rem;
+    z-index: 10;
+}
+
+.help-services{
+    margin: 1.5rem 0;
+    flex: 1;
+    overflow-y: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.help-services::-webkit-scrollbar {
+    display: none;
+}
+
+.help-service{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.507);
+    padding: 2rem 0;
+}
+
+.help-service .img-wrapper{
+    width: 57px;
+}
+
+.help-service .img-wrapper img{
+    width: 100%;
+}
+
+.help-service span{
+    font-size: 23px;
+    font-weight: 500;
+}
+
+.help-service p{
+    font-size: 23px;
+}
+
+@media (max-width: 1600px){
+    .what-we-do-left h2, .what-we-do-right h3{
+        font-size: 30px;
+    }
+    .what-we-do-left p, .what-we-do-right span, .what-we-do-right p{
+        font-size: 20px;
+    }
+    .help-service .img-wrapper{
+        width: 50px;
+    }
+}
+
+@media (max-width: 1200px){
+    .what-we-do-left h2, .what-we-do-right h3{
+        font-size: 28px;
+    }
+    .what-we-do-left p, .what-we-do-right span, .what-we-do-right p{
+        font-size: 18px;
+    }
+    .help-service .img-wrapper{
+        width: 40px;
+    }
+}
+
+@media (max-width: 1024px){
+    .what-we-do-left{
+        gap: 1.5rem;
+    }
+    .what-we-do-left h2, .what-we-do-right h3{
+        font-size: 25px;
+    }
+    .what-we-do-left p, .what-we-do-right span, .what-we-do-right p{
+        font-size: 16px;
+    }
+    .help-service .img-wrapper{
+        width: 35px;
+    }
+}
+
+@media (max-width: 768px){
+    .what-we-do-wrapper{
+        flex-direction: column;
+        height: 800px;
+    }
+    .what-we-do-left{
+        padding: 2rem;
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.507);
+        flex: none;
+        align-self: stretch;
+    }
+    .what-we-do-right{
+        margin: 0 2rem;
+        flex: 1;
+        overflow: hidden;
+    }
+    .what-we-do-right h3{
+        padding: 1rem 0;
+        margin: 0;
+        font-size: 22px;
+    }
+    .help-services{
+        margin: 0;
+        flex: 1;
+        overflow-y: scroll;
+    }
+    .what-we-do-left h2{
+        font-size: 24px;
+    }
+    .what-we-do-left p, .what-we-do-right span, .what-we-do-right p{
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 600px){
+    .what-we-do{
+        margin: 3rem 0;
+    }
+    .what-we-do-wrapper{
+        border-radius: 20px;
+        height: 450px;
+    }
+    .what-we-do-left{
+        padding: 1.5rem;
+        gap: 1.5rem;
+    }
+    .what-we-do-right{
+        margin: 0 1.5rem;
+    }
+    .what-we-do-left h2, .what-we-do-right h3{
+        font-size: 20px;
+    }
+    .what-we-do-left p, .what-we-do-right span, .what-we-do-right p{
+        font-size: 14px;
+    }
+    .help-service .img-wrapper{
+        width: 30px;
+    }
+    .help-service{
+        padding: 1.5rem 0;
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 480px){
+    .what-we-do{
+        margin: 2rem 0;
+    }
+    .what-we-do-wrapper{
+        border-radius: 15px;
+        height: 400px;
+    }
+    .what-we-do-left, .what-we-do-right{
+        padding: 1rem;
+        margin: 0 1rem;
+    }
+    .what-we-do-left h2{
+        font-size: 20px;
+    }
+    .what-we-do-right h3{
+        font-size: 18px;
+        padding: 0.5rem 0;
+    }
+    .what-we-do-left p, .what-we-do-right span, .what-we-do-right p{
+        font-size: 13px;
+    }
+    .help-service .img-wrapper{
+        width: 25px;
+    }
+    .help-service{
+        padding: 1rem 0;
+    }
+}
+
+@media (max-width: 375px){
+    .what-we-do-wrapper{
+        height: 350px;
+    }
+    .what-we-do-left, .what-we-do-right{
+        padding: 1rem 0.75rem;
+        margin: 0 0.75rem;
+    }
+    .what-we-do-left{
+        gap: 1rem;
+    }
+    .what-we-do-left h2{
+        font-size: 18px;
+    }
+    .what-we-do-right h3{
+        font-size: 16px;
+    }
+    .what-we-do-left p, .what-we-do-right span, .what-we-do-right p{
+        font-size: 12px;
+    }
+}
