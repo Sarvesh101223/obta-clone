@@ -2,7 +2,6 @@
     margin-top: 5rem;
     margin-bottom: 5rem;
 }
-
 .what-we-do-wrapper{
     position: relative;
     display: flex;
@@ -12,7 +11,6 @@
     color: #fff;
     height: 600px;
 }   
-
 .what-we-do-left{
     display: flex;
     flex-direction: column;
@@ -23,58 +21,51 @@
     padding: 10rem 4rem;
     border-right: 1px solid rgba(255, 255, 255, 0.507);
 }
-
 .what-we-do-left h2{
     font-weight: 400;
 }
-
 .what-we-do-left p{
     font-size: 22px;
 }
-
 .what-we-do-left .btn{
     background: #fff;
     color: var(--dark);
     position: relative;
     overflow: hidden;
 }
-
 .what-we-do-left .btn:hover span{
     color: #fff;
 }
 
 .what-we-do-left .btn::before{
     content: "";
-    position: absolute;
-    top: 0;
     left: -100%;
     width: 100%;
     height: 100%;
+    border-radius: 5px;
     background: var(--dark);
     transition: all 0.3s ease;
-    z-index: -1;
 }
 
 .what-we-do-left .btn:hover::before{
     left: 0;
 }
 
+
 .what-we-do-right{
-    margin: 0 3rem;
     flex: 1;
     display: flex;
     flex-direction: column;
     height: 100%;
 }
-
 .what-we-do-right h3{
+    padding-left: 2rem;
     font-weight: 400;
     position: sticky;
     top: 0;
     margin-top: 1rem;
     z-index: 10;
 }
-
 .help-services{
     margin: 1.5rem 0;
     flex: 1;
@@ -82,36 +73,29 @@
     scrollbar-width: none;
     -ms-overflow-style: none;
 }
-
 .help-services::-webkit-scrollbar {
     display: none;
 }
-
 .help-service{
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
     border-bottom: 1px solid rgba(255, 255, 255, 0.507);
-    padding: 2rem 0;
+    padding: 2rem 2rem;
 }
-
 .help-service .img-wrapper{
     width: 57px;
 }
-
 .help-service .img-wrapper img{
     width: 100%;
 }
-
 .help-service span{
     font-size: 23px;
     font-weight: 500;
 }
-
 .help-service p{
     font-size: 23px;
 }
-
 @media (max-width: 1600px){
     .what-we-do-left h2, .what-we-do-right h3{
         font-size: 30px;
@@ -123,7 +107,6 @@
         width: 50px;
     }
 }
-
 @media (max-width: 1200px){
     .what-we-do-left h2, .what-we-do-right h3{
         font-size: 28px;
@@ -135,7 +118,6 @@
         width: 40px;
     }
 }
-
 @media (max-width: 1024px){
     .what-we-do-left{
         gap: 1.5rem;
@@ -150,7 +132,6 @@
         width: 35px;
     }
 }
-
 @media (max-width: 768px){
     .what-we-do-wrapper{
         flex-direction: column;
@@ -185,21 +166,42 @@
         font-size: 15px;
     }
 }
-
 @media (max-width: 600px){
     .what-we-do{
-        margin: 3rem 0;
+        margin: 3rem auto;
+        padding: 0 1rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-sizing: border-box;
     }
     .what-we-do-wrapper{
         border-radius: 20px;
-        height: 450px;
+        height: 700px;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
     }
     .what-we-do-left{
         padding: 1.5rem;
         gap: 1.5rem;
+        flex: 0 0 auto;
+        height: auto;
     }
     .what-we-do-right{
         margin: 0 1.5rem;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+        overflow: hidden;
+    }
+    .help-services{
+        flex: 1;
+        overflow-y: auto;
+        margin: 0;
+        height: calc(100% - 60px);
+        min-height: 200px;
     }
     .what-we-do-left h2, .what-we-do-right h3{
         font-size: 20px;
@@ -215,18 +217,32 @@
         gap: 1rem;
     }
 }
-
 @media (max-width: 480px){
     .what-we-do{
-        margin: 2rem 0;
+        margin: 2rem auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0 1rem;
+        box-sizing: border-box;
     }
     .what-we-do-wrapper{
         border-radius: 15px;
-        height: 400px;
+        width: 100%;
+        margin: 0 auto;
     }
     .what-we-do-left, .what-we-do-right{
         padding: 1rem;
+    }
+    .what-we-do-right{
         margin: 0 1rem;
+        min-height: 0;
+    }
+    .help-services{
+        height: calc(100% - 50px);
+        min-height: 180px;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
     }
     .what-we-do-left h2{
         font-size: 20px;
@@ -245,10 +261,17 @@
         padding: 1rem 0;
     }
 }
-
 @media (max-width: 375px){
+    .what-we-do{
+        padding: 0 0.5rem;
+        margin: 2rem auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-sizing: border-box;
+    }
     .what-we-do-wrapper{
-        height: 350px;
+        margin: 0 auto;
     }
     .what-we-do-left, .what-we-do-right{
         padding: 1rem 0.75rem;
@@ -256,6 +279,10 @@
     }
     .what-we-do-left{
         gap: 1rem;
+    }
+    .help-services{
+        height: calc(100% - 45px);
+        min-height: 150px;
     }
     .what-we-do-left h2{
         font-size: 18px;

@@ -2,24 +2,30 @@
     width: 100%;
     overflow: hidden;
     box-shadow: 0 1px 5px rgba(0,0,0,0.5);
+    position: relative;
 }
 
-.navbar-wrapper{
+.navbar-wrapper {
     width: 85%;
     margin: 1rem auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    position: relative;
 }
 
 .nav-links {
     display: flex;
     gap: 3rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
 .nav-links li a {
     color: #000;
     font-size: 18px;
+    text-decoration: none;
     transition: color 0.3s ease;
 }
 
@@ -32,6 +38,11 @@
     gap: 1rem;
 }
 
+.contact-btn {
+    background: var(--red);
+    color: white;
+}
+
 .contact-btn .arrow {
     margin-left: 1rem;
     width: 25px;
@@ -40,6 +51,7 @@
     justify-content: center;
     align-items: center;
     background: #fff;
+    border-radius: 50%;
 }
 
 .contact-btn .arrow img {
@@ -47,12 +59,47 @@
     transform: rotate(-52.76deg);
 }
 
-.contact-btn{
-    background: var(--red);
+.hamburger-menu {
+    display: none;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 30px;
+    height: 30px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 1001;
 }
 
-@media (max-width: 1600px){
-    .navbar-wrapper{
+.hamburger-menu .bar {
+    width: 100%;
+    height: 3px;
+    background-color: #333;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+    transform-origin: center;
+}
+
+.hamburger-menu.active .bar:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.hamburger-menu.active .bar:nth-child(2) {
+    opacity: 0;
+    transform: translateX(-100%);
+}
+
+.hamburger-menu.active .bar:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+.menu-overlay {
+    display: none;
+}
+
+@media (max-width: 1600px) {
+    .navbar-wrapper {
         width: 90%;
     }
 }
@@ -89,38 +136,117 @@
     .btn {
         padding: 0.3rem 1rem;
     }
-    .btn span{
+    .btn span {
         font-size: 16px;
     }
 }
 
 @media (max-width: 1050px) {
-    .navbar{
+    .hamburger-menu {
+        display: flex;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background: #fff;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        transition: right 0.3s ease;
+        z-index: 1000;
+        box-shadow: -2px 0 5px rgba(0,0,0,0.1);
+    }
+
+    .nav-links.active {
+        right: 0;
+    }
+
+    .nav-links li {
+        opacity: 0;
+        transform: translateY(20px);
+        animation: none;
+    }
+
+    .nav-links.active li {
+        opacity: 1;
+        transform: translateY(0);
+        animation: fadeInUp 0.5s ease forwards;
+        animation-delay: calc(var(--i) * 0.1s);
+    }
+
+    .nav-links li:nth-child(1) { --i: 1; }
+    .nav-links li:nth-child(2) { --i: 2; }
+    .nav-links li:nth-child(3) { --i: 3; }
+    .nav-links li:nth-child(4) { --i: 4; }
+    .nav-links li:nth-child(5) { --i: 5; }
+    .nav-links li:nth-child(6) { --i: 6; }
+
+    @keyframes fadeInUp {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .nav-links li a {
+        font-size: 20px;
+        font-weight: 500;
+        padding: 1rem 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+    }
+
+    .nav-btns {
+        position: fixed;
+        bottom: 3rem;
+        left: 50%;
+        transform: translateX(-50%);
+        flex-direction: column;
+        gap: 1rem;
+        width: 80%;
+        max-width: 300px;
+        opacity: 0;
+        transition: opacity 0.3s ease 0.2s;
+        z-index: 1000;
+    }
+
+    .nav-btns.active {
+        opacity: 1;
+    }
+
+    .nav-btns .btn {
+        width: 100%;
+        padding: 1rem 1.5rem;
+        min-height: 48px;
+    }
+
+    .btn .arrow {
+        margin-left: 0.5rem;
+    }
+
+    .menu-overlay {
+        display: block;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.5);
+        z-index: 999;
+    }
+
+    .navbar {
         width: 100%;
     }
 
     .navbar-wrapper {
-        flex-direction: column;
-        align-items: flex-start;
         margin: 2rem 0.5rem;
-    }
-    .nav-links {
-        flex-direction: column;
-        gap: 1rem;
-        width: 100%;
-    }
-    .nav-links li a {
-        font-size: 16px;
-    }
-    .nav-btns {
-        flex-direction: column;
-        gap: 1rem;
-        width: 100%;
-    }
-    /* .btn {
-        paddng
-    } */
-    .btn .arrow {
-        margin-left: 0.5rem;
     }
 }

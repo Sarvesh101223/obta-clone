@@ -1,0 +1,82 @@
+.operation {
+    padding: 2.5rem 0;
+    background: #ED1D24;
+    color: #fff;
+}
+
+.operation-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.operation-wrapper h2 {
+    width: 75%;
+    font-weight: 400;
+    font-size: clamp(24px, 4vw, 35px);
+}
+
+.operation-wrapper span {
+    font-weight: 300;
+    font-size: clamp(18px, 3vw, 25px);
+}
+
+.operation-wrapper .btn {
+    background: transparent;
+    border: 1px solid #fff;
+    padding: 0.75rem 1.5rem;
+    white-space: nowrap;
+}
+
+.operation-wrapper .btn:hover span {
+    color: #ED1D24;
+}
+
+@media (max-width: 1024px) {
+    .operation {
+        padding: 2rem 0;
+    }
+    
+    .operation-wrapper h2 {
+        width: 70%;
+    }
+}
+
+@media (max-width: 768px) {
+    .operation {
+        padding: 1.5rem 0;
+    }
+    
+    .operation-wrapper {
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: center;
+    }
+    
+    .operation-wrapper h2 {
+        width: 100%;
+        max-width: 600px;
+    }
+    
+    .operation-wrapper .btn {
+        padding: 0.875rem 2rem;
+        min-width: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    .operation {
+        padding: 1rem 0;
+    }
+    
+    .operation-wrapper {
+        gap: 1rem;
+    }
+    
+    .operation-wrapper .btn {
+        padding: 0.75rem 1.5rem;
+        min-width: auto;
+        width: 100%;
+        max-width: 200px;
+    }
+}

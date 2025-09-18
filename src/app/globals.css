@@ -143,6 +143,7 @@ p{
 
 a{
     font-family: "Degular";
+    color: #000;
     text-decoration: none;
 }
 
@@ -207,10 +208,17 @@ button{
     left: 0;
 }
 
-
 ul, ol{
     font-family: "Degular";
     list-style: none;
+}
+
+span{
+  font-family: "Degular";
+}
+
+li{
+  font-size: 20px;
 }
 
 @media (max-width: 1600px){

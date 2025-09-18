@@ -1,0 +1,49 @@
+.proposal-card{
+    background: #f8f8f8;
+    padding: 4rem 2rem;
+    color: #000;
+    border-radius: 30px;
+}
+
+.proposal-wrapper{
+    display: flex;
+    text-align: start;
+}
+
+.proposal-content{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.proposal-content h2{
+    margin: 1.5rem 0;
+    font-size: 25px;
+    font-weight: 400;
+    width: 60%;
+}
+
+.proposal-content p{
+    font-size: 22px;
+    font-weight: 300;
+    color: #565555;
+    width: 60%;
+}
+
+.proposal-btns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 0.5;
+    gap: 1.5rem;
+}
+
+
+.proposal-btns .btn{
+    padding: 2rem 4rem;
+    height: 3rem;
+}
+
+.proposal-btns .btn span{
+    width: 100%;
+}
