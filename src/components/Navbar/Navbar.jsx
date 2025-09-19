@@ -17,8 +17,8 @@ const Navbar = () => {
     <div className='navbar'>
       <div className="navbar-wrapper container">
         <img className='logo' src="/assets/images/logo.svg" alt="Logo" />
-        
-        <button 
+
+        <button
           className={`hamburger-menu ${isMenuOpen ? 'active' : ''}`}
           onClick={toggleMenu}
           aria-label="Toggle navigation menu"
@@ -39,11 +39,13 @@ const Navbar = () => {
 
         <div className={`nav-btns ${isMenuOpen ? 'active' : ''}`}>
           <button className="btn contact-btn" onClick={closeMenu}>
-            Contact Us 
+            <span className="btn-text">Contact Us</span>
             <div className="arrow">
               <img src="/assets/images/arrow.svg" alt="Arrow" />
             </div>
           </button>
+
+
           <button className='btn hover-btn' onClick={closeMenu}>
             <span>Book a Demo</span>
           </button>

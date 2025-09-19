@@ -5,6 +5,7 @@ import Operations from "./Operations/Operations"
 import WhyOBTA from "./WhyOBTA/WhyOBTA"
 import Testimonials from "./Testimonials/Testimonials"
 import CreditOps from "./CreditOps/CreditOps"
+import Blog from "./Blog/Blog"
 
 const Home = () => {
   return (
@@ -16,6 +17,7 @@ const Home = () => {
       <WhyOBTA />
       <Testimonials />
       <CreditOps />
+      <Blog />
     </div>
   )
 }

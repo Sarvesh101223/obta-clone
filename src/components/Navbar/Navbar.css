@@ -51,12 +51,125 @@
     justify-content: center;
     align-items: center;
     background: #fff;
-    border-radius: 50%;
+    border-radius: 3px;
+    position: relative;
+    overflow: hidden;
 }
 
 .contact-btn .arrow img {
     width: 20px;
     transform: rotate(-52.76deg);
+    display: inline-block;
+    position: relative;
+}
+
+.btn-text {
+    display: inline-block;
+    position: relative;
+}
+
+.contact-btn:hover .btn-text {
+    animation: slideUpFadeOut 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+.contact-btn:not(:hover) .btn-text {
+    animation: slideDownFadeIn 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+.contact-btn:hover .arrow img {
+    animation: arrowSlideUpFadeOut 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+.contact-btn:not(:hover) .arrow img {
+    animation: arrowSlideDownFadeIn 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+@keyframes slideUpFadeOut {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    30% {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    50% {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    70% {
+        opacity: 0.3;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideDownFadeIn {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    30% {
+        opacity: 0.3;
+    }
+    50% {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    70% {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes arrowSlideUpFadeOut {
+    0% {
+        transform: rotate(-52.76deg) translate(0, 0);
+        opacity: 1;
+    }
+    30% {
+        transform: rotate(-52.76deg) translate(40px, 0);
+        opacity: 0;
+    }
+    50% {
+        transform: rotate(-52.76deg) translate(-40px, 0);
+        opacity: 0;
+    }
+    70% {
+        opacity: 0.3;
+    }
+    100% {
+        transform: rotate(-52.76deg) translate(0, 0);
+        opacity: 1;
+    }
+}
+
+@keyframes arrowSlideDownFadeIn {
+    0% {
+        transform: rotate(-52.76deg) translate(0, 0);
+        opacity: 1;
+    }
+    30% {
+        opacity: 0.3;
+    }
+    50% {
+        transform: rotate(-52.76deg) translate(-40px, 0);
+        opacity: 0;
+    }
+    70% {
+        transform: rotate(-52.76deg) translate(40px, 0);
+        opacity: 0;
+    }
+    100% {
+        transform: rotate(-52.76deg) translate(0, 0);
+        opacity: 1;
+    }
 }
 
 .hamburger-menu {

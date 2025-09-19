@@ -1,49 +1,138 @@
-.proposal-card{
-    background: #f8f8f8;
+.proposal-card {
     padding: 4rem 2rem;
+    background: #f8f8f8;
     color: #000;
     border-radius: 30px;
 }
 
-.proposal-wrapper{
+.proposal-card-wrapper {
     display: flex;
-    text-align: start;
-}
-
-.proposal-content{
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-}
-
-.proposal-content h2{
-    margin: 1.5rem 0;
-    font-size: 25px;
-    font-weight: 400;
-    width: 60%;
-}
-
-.proposal-content p{
-    font-size: 22px;
-    font-weight: 300;
-    color: #565555;
-    width: 60%;
-}
-
-.proposal-btns{
-    display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
-    flex: 0.5;
+}
+
+.proposal-card-title {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
     gap: 1.5rem;
 }
 
-
-.proposal-btns .btn{
-    padding: 2rem 4rem;
-    height: 3rem;
+.card-title {
+    width: 60%;
+    font-size: 40px;
+    font-weight: 300;
+    line-height: 1.2;
 }
 
-.proposal-btns .btn span{
-    width: 100%;
+.proposal-card-title p {
+    width: 70%;
+}
+
+.proposal-card-btns {
+    display: flex;
+    flex: 0.4;
+    gap: 1.5rem;
+}
+
+.proposal-card-btns .btn:nth-child(2) {
+    background: transparent;
+    border: 1px solid var(--red);
+}
+
+.proposal-card-btns .btn:nth-child(2) span {
+    color: var(--red);
+}
+
+.proposal-card-btns .btn:nth-child(2):hover span {
+    color: #fff;
+}
+
+.proposal-card-btns .btn:nth-child(2)::before {
+    background: var(--red);
+}
+
+@media (max-width: 1660px) {
+    .card-title {
+        width: 80%;
+        font-size: 36px;
+    }
+    .proposal-card-btns {
+        flex: 0.65;
+    }
+}
+
+@media (max-width: 1440px) {
+    .card-title {
+        font-size: 30px;
+    }
+    .proposal-card-btns .btn {
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 1200px) {
+    .proposal-card-btns .btn {
+        padding: 1rem 2rem;
+    }
+    .proposal-card-btns .btn span {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .proposal-card {
+        padding: 3rem 1.5rem;
+        border-radius: 25px;
+    }
+    .proposal-card-wrapper {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2rem;
+    }
+    .card-title {
+        width: 70%;
+        font-size: 25px;
+    }
+    .proposal-card-title p {
+        width: 85%;
+    }
+    .proposal-card-btns {
+        flex: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .proposal-card {
+        padding: 2rem 1rem;
+        border-radius: 20px;
+    }
+    .proposal-card-title {
+        flex: none;
+    }
+    .card-title {
+        width: 100%;
+        font-size: 28px;
+    }
+    .proposal-card-title p {
+        width: 100%;
+    }
+    .proposal-card-btns {
+        margin: 0 auto;
+        flex-direction: column;
+        gap: 1rem;
+        width: 80%;
+    }
+}
+
+@media (max-width: 480px) {
+    .proposal-card {
+        padding: 1.5rem 1rem;
+    }
+    .card-title {
+        font-size: 24px;
+    }
+    .proposal-card-btns {
+        gap: 0.75rem;
+    }
 }

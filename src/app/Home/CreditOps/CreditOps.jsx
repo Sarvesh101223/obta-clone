@@ -43,6 +43,7 @@ const CreditOps = () => {
                     </div>
                 </div>
             </div>
+
             <ProposalCard />
         </div>
     </section>
